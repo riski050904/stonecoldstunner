@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOODIE MURAH</title>
+    <style>
+        /* Dasar & Background */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+        }
+
+        /* Header */
+        header {
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+        }
+        .logo {
+            max-height: 60px;
+            width: auto;
+        }
+
+        /* Body / Main Content */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            max-width: 600px;
+            text-align: center;
+        }
+        .hero-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+        }
+
+        /* Container Tombol */
+        .button-group {
+            display: flex;
+            gap: 15px;
+            width: 100%;
+        }
+        .btn {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s, opacity 0.2s;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Warna Tombol */
+        .btn-buy {
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .btn-cart {
+            background-color: #333333;
+            color: #ffffff;
+            border: 1px solid #555;
+        }
+
+        /* Footer */
+        footer {
+            padding: 30px 0;
+            color: #888;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* Responsif untuk layar kecil */
+        @media (max-width: 480px) {
+            .button-group {
+                flex-direction: row; /* Tetap sejajar sesuai permintaan */
+            }
+            .btn {
+                padding: 12px 10px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo" class="logo">
+    </header>
+
+    <main>
+        <img src="slide.avif" alt="Gambar Produk" class="hero-image">
+
+        <div class="button-group">
+            <a href="#" class="btn btn-buy">Beli Sekarang</a>
+            <a href="#" class="btn btn-cart">Keranjang</a>
+        </div>
+    </main>
+
+    <footer>
+        TRUSTED ONLINE SHOP SINCE 2020
+    </footer>
+
+</body>
+</html>
